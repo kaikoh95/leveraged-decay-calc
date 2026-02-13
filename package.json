@@ -1,0 +1,11 @@
+{
+  "name": "leveraged-decay-calc",
+  "version": "1.0.0",
+  "description": "Calculate leveraged ETF decay over time using geometric Brownian motion",
+  "main": "index.js",
+  "bin": {
+    "leveraged-decay-calc": "./index.js"
+  },
+  "keywords": ["leveraged", "etf", "decay", "volatility", "finance"],
+  "license": "MIT"
+}
