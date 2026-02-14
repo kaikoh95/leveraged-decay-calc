@@ -6,6 +6,15 @@
   "bin": {
     "leveraged-decay-calc": "./index.js"
   },
-  "keywords": ["leveraged", "etf", "decay", "volatility", "finance"],
-  "license": "MIT"
+  "keywords": [
+    "leveraged",
+    "etf",
+    "decay",
+    "volatility",
+    "finance"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/index.test.js"
+  }
 }
